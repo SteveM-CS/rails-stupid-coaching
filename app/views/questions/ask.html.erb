@@ -1,0 +1,19 @@
+<h1>Ask your coach anything</h1>
+
+<%= form_with url: "/answer", method: :get, data: { turbo: false } do %>
+  <div>
+    <%= label_tag :question, "Your question" %>
+    <%= text_field_tag :question %>
+  </div>
+  <div>
+    <%= submit_tag "Ask!" %>
+  </div>
+<% end %>
+
+
+ <%# <form action="/answer" data-turbo="false">
+  <label for="question">Your question</label>
+  <input type="text" id="question" name="question">
+  <input type="submit" value="Ask!">
+</form>
+%>
